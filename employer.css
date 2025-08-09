@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #110264, #ffffff);
+    color: #333;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+
+.login-container {
+    background: white;
+    width: 300px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+.login h1{
+    margin-bottom: 20px;
+    color: #000408;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #32cc13;
+}
+
+form {
+    padding: auto;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+form label {
+    text-align: left;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+form input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    background-color: #023516;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+select[name="sexe"]{
+     padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+     text-align: left;
+    font-size: 14px;
+    width: 100%;
+     display: block;
+
+}
+form button:hover {
+    background-color: #3f9b5e;
+}
+
+.footer {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    font-size: 14px;
+    background: linear-gradient(to right, #f3f3f5, #0a064b);
+}
+
+.footer ul {
+    list-style: left;
+    padding: 0;
+}
+
+.footer li {
+    margin: 5px 0;
+}

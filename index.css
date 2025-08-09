@@ -1,0 +1,24 @@
+body{margin: 0;
+    padding: 20px;
+       display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color:rgb(53, 1, 1);
+        
+}
+form{
+    background-color: rgb(199, 134, 145);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 456PX;
+    margin: auto;
+    
+
+}
+div{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    margin-bottom: 4px;
+}

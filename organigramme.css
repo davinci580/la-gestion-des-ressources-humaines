@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    background-color: #033f63;
+    color: white;
+    min-height: 100vh;
+}
+
+.sidebar .logo {
+    text-align: center;
+    padding: 20px;
+}
+
+.sidebar .logo img {
+    height: 50px;
+}
+
+.sidebar .menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar .menu li {
+    padding: 15px;
+    cursor: pointer;
+}
+
+.sidebar .menu li:hover,
+.sidebar .menu li.active {
+    background-color: #005792;
+}
+
+.main-content {
+    flex: 1;
+    background-color: #f4f6f8;
+    padding: 0;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #005792;
+    padding: 10px;
+    color: white;
+}
+
+.top-bar .stats button {
+    background: #007acc;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    margin: 0 5px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.top-bar .stats button span {
+    background: #004466;
+    padding: 2px 5px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.grid-container {
+    display: flex;
+    gap: 20px;
+}
+
+.structures {
+    background: white;
+    padding: 10px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.structures ul {
+    list-style: none;
+    padding: 0;
+}
+
+.structures li {
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.personnel {
+    flex: 1;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+.personnel table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.personnel th,
+.personnel td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.personnel th {
+    background: #f0f0f0;
+}
+
+.personnel button {
+    background: #007acc;
+    color: white;
+    border: none;
+    margin-right: 5px;
+    padding: 4px 6px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.personnel button:hover {
+    background: #005792;
+}
+
+.logo {
+    height: 60px;
+}
